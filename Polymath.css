@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Polymath';
+    src: url('fonts/Polymath-Regular.eot');
+    src: url('fonts/Polymath-Regular.eot?#iefix') format('embedded-opentype'),
+         url('fonts/Polymath-Regular.woff2') format('woff2'),
+         url('fonts/Polymath-Regular.woff') format('woff'),
+         url('fonts/Polymath-Regular.ttf')  format('truetype'),
+         url('fonts/Polymath-Regular.svg#Polymath') format('svg');
+}
