@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Polymath Semibold';
+    src: url('fonts/Polymath-SemiboldIt.eot');
+    src: url('fonts/Polymath-SemiboldIt.eot?#iefix') format('embedded-opentype'),
+         url('fonts/Polymath-SemiboldIt.woff2') format('woff2'),
+         url('fonts/Polymath-SemiboldIt.woff') format('woff'),
+         url('fonts/Polymath-SemiboldIt.ttf')  format('truetype'),
+         url('fonts/Polymath-SemiboldIt.svg#Polymath Semibold') format('svg');
+}
